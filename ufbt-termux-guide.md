@@ -159,7 +159,7 @@ There are **three separate directories** of ELF binaries in the toolchain. Missi
 ## Step 7: Install Python Dependencies
 
 ```bash
-pip install colorlog heatshrink2 pyelftools
+pip install colorlog heatshrink2 pyelftools scons pillow
 ```
 
 | Package | Required for |
@@ -167,6 +167,8 @@ pip install colorlog heatshrink2 pyelftools
 | `colorlog` | Build script logging |
 | `heatshrink2` | Icon/asset compression |
 | `pyelftools` | FAP post-processing (the `FASTFAP` step) |
+| `scons` | Required outside of the ~/.ufbt directory as a separate binary because I didn't feel like debugging more and it's a simple fix |
+| `pillow` | Used to cover your face and scream into because all the error says if you don't have it is "convert: No such file or directory" leaving you to somehow figure it out or "just know what that error means" |
 
 ## Step 8: Build!
 
